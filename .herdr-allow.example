@@ -1,0 +1,8 @@
+# Example .herdr-allow — copy this to your repository root as `.herdr-allow`
+# and list the gitignored files that should be copied into new worktrees.
+# Paths and globs are relative to the repository root.
+
+.env
+.env.*
+#config/local.settings.json
+#secrets/
